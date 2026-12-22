@@ -1,0 +1,36 @@
+body {
+margin: 0;
+background: #17171d;
+color: #f5f5f7;
+font-family: Arial, sans-serif;
+}
+
+#root {
+min-height: 100vh;
+}
+
+#activities {
+text-align: center;
+padding: 30px 20px;
+}
+
+#activities ul {
+list-style: none;
+padding: 0;
+margin: 20px auto;
+}
+
+#activities li {
+margin: 25px 0;
+}
+
+#activities li p {
+color: #a5a5b3;
+margin: 8px 0;
+}
+
+#activities li h3 {
+font-size: 20px;
+margin: 5px 0;
+color: white;
+}
